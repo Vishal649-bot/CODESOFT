@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+}
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 1rem 0;
+  text-align: center;
+}
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.container {
+    position: relative;
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+section {
+  margin: 40px 0;
+}
+#about img {
+  width: 76px;
+  border-radius: 50%;
+  float: left;
+  margin-right: 20px;
+}
+h2 {
+  border-bottom: 2px solid #007BFF;
+  padding-bottom: 5px;
+  color: #333;
+}
+.skills li, .projects li {
+  margin-bottom: 8px;
+}
+.projects img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+}
+.resume a {
+  background: #007BFF;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+}
+footer {
+  text-align: center;
+  background-color: #222;
+  color: white;
+  padding: 15px 0;
+}
+@media (max-width: 600px) {
+  #about img {
+    float: none;
+    display: block;
+    margin: auto;
+  }
+}
+
+.image{
+    position: relative;
+    top: -20px;
+}
